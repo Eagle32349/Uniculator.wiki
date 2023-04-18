@@ -30,3 +30,7 @@ Rivers is for boat on river with flow calculations.
 ------------------------------------------
 
 Binary - Encoder & Decoder is self-descriptive.
+
+------------------------------------------
+
+Geometry I - simple geometry.
