@@ -37,4 +37,4 @@ Simple Geometry - Obviously
 
 ------------------------------------------
 
-Formula Solver - Based on what General area of knowledge (aka Triangle, Pressure, Polyhedron and etc.)
+Formula Solver - Based on what General area of knowledge (aka Triangle, Pressure, Polyhedron and etc.) you can get everything that can be found based on given values. It'll also have a way to deal with the Units too.
